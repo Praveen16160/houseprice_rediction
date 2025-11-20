@@ -1,0 +1,115 @@
+#f1{
+    /* margin-top:10px;
+    margin-bottom: none;
+    background-color:rgb(103, 211, 238); */
+    background-color:rgb(103, 211, 238);
+    position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  /* background-color: red; */
+  /* color: white; */
+  text-align: center;
+}
+p {
+    color:beige;
+    text-align:center;
+}
+#cop {
+    color:black;
+    text-align: center;
+}
+h3{
+    /* color:red; */
+    margin:auto;
+    text-align: center;
+}
+
+h2{
+    color: black;
+    margin: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+#btn{
+    margin:auto;
+    display:block;
+}
+#auth{
+    color:red;
+}
+#price{
+    color:#faca09;
+    text-align:center;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+#head1{
+    color:cyan;
+    margin-bottom: 20px;
+    font-family:cursive;
+    font-weight:bolder;
+    
+
+}
+#link{
+    color:beige;
+    background-color:red;
+    
+    margin:auto;
+    display:block;
+    text-align:center;
+}
+
+#titlepage{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.row p{
+    color:white ;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+#auth{
+    color: #fc350d;
+}
+
+#head1 h2{
+    color: cyan;
+}
+.row input{
+    border: 2px solid cyan;
+}
+#inputState{
+    border: 2px solid cyan;
+}
+
+
+
+input.form-control:hover,
+select.form-select:hover {
+  border-color: cyan;
+  box-shadow: 0 0 30px cyan;
+  background-color: #e0f7fa;
+  /* transition: all 0.3s ease-in-out; */
+}
+
+input.form-control:focus,
+select.form-select:focus {
+  border-color: cyan;
+  box-shadow: 0 0 12px rgba(0, 255, 255, 1);
+  background-color: #ccf2f4;
+  outline: none;
+}
+.mam{
+    font-size: larger;
+}
+
+.glow-font price{
+    font-family: 'Orbitron', sans-serif;
+    color: #FF00FF;
+    text-shadow: 0 0 10px #FF00FF, 0 0 20px #FF00FF;
+    font-weight: 700;
+  }
+ 
